@@ -1,7 +1,7 @@
 # 🏥 Pharmacy Intelligence POC
 ### Multi-Agent RAG System built with LangGraph · LangChain · FAISS · OpenAI
 
-A working proof-of-concept for AI-powered pharmacy Q&A at CVS Health scale.  
+A working proof-of-concept for AI-powered pharmacy Q&A .  
 Built to demonstrate how LangGraph agent orchestration can power clinical decision support — with guardrails designed for a regulated healthcare environment.
 
 ---
