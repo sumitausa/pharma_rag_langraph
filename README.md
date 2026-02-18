@@ -85,6 +85,15 @@ ask("What is the drug interaction risk between Warfarin and Amoxicillin?")
 
 ---
 
+## 🔍 Live Agent Trace
+
+View a full LangSmith trace of the 4-agent pipeline in action:  
+👉 [View Trace on LangSmith]([your-trace-url-here](https://smith.langchain.com/public/7ac69157-d33c-4d1c-898c-96c3e9d9c2a5/r))
+
+Trace shows: Router classification → FAISS retrieval → answer synthesis → confidence check, with token counts and latency at each step.
+
+---
+
 ## What This Scales To in Production
 
 | Current POC | Production at CVS Health |
